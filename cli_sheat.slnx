@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cli_sheat/cli_sheat.vcxproj" Id="b5470a54-e2b8-41a9-a501-af4e6b620773" />
+</Solution>
